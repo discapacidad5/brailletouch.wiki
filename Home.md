@@ -13,13 +13,19 @@ La línea Braille  brailletouch  permite comunicarse con el ordenador y disposit
 
 La línea Braille  brailletouch consta de:
 
-40, celdas táctiles
-1, celdas Braille
-Un sensor (botón de desplazamiento del cursor) encima de la celda Braille.
-Teclado Braille de 8 teclas, estilo Perkins
-Dos botones de desplazamiento, dos teclas balancín, dos selectores, dos teclas Shift un teclado de desplazamiento múltiple derecha izquierda arriba abajo seleccionar y de los lados  tabulador y chif tabulador, Un balancín de navegación y un botón de modo a cada extremo de la línea, para la navegación rápida por archivos, listas y menús.
-Conexión USB con el ordenador
-Compatibilidad con ciertos teléfonos y otros dispositivos móviles mediante lectores de pantalla
+* 40, celdas táctiles
+* 1, celdas Braille
+* Un boton sensor (botón de desplazamiento del cursor) encima de la celda Braille.
+* Teclado Braille de 8 teclas, estilo Perkins
+* Dos botones de desplazamiento 
+* dos teclas balancín
+* dos selectores
+* dos teclas Shift 
+* un teclado de desplazamiento múltiple derecha izquierda arriba abajo seleccionar y de los lados  tabulador y chif tabulador
+* Un balancín de navegación 
+* un botón de modo a cada extremo de la línea, para la navegación rápida por archivos, listas y menús.
+* Conexión USB con el ordenador
+* Compatibilidad con ciertos teléfonos y otros dispositivos móviles mediante lectores de pantalla
 
 
 **Descripción física**
