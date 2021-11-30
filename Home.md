@@ -36,6 +36,8 @@ la celda Braille están situadas en la parte frontal del lado derecho de la unid
 
 la pantalla braille cuenta con 40 celdas táctiles que están situadas en la parte frontal central de la unidad 
 
+A la izquierda esta el teclado de desplazamiento múltiple, cuenta con teclas de dicción y selección  estilo Jockey  y tercas a la izquierda y derecha correspondiente a tab y chif + tab
+
 Por encima de la celdas táctiles se encuentra un teclado Braille (estilo Perkins) de ocho teclas. Estas teclas se utilizan para escribir texto y ejecutar comandos. En el borde frontal, situada en el centro y por debajo de las celdas Braille, se encuentra la BARRA ESPACIADORA. Ésta se utiliza en combinación con las teclas Braille para introducir comandos. Los comandos que se ejecutan con la BARRA ESPACIADORA se denominan Cor. Por ejemplo, COR L o COR 1-2-3. de lado y lado de la BARRA ESPACIADORA están las teclas tecla SHIFT izquierda, tecla SHIFT derecha
 
 En la parte frontal del equipo se encuentran, de izquierda a derecha, los siguientes controles: 
