@@ -1,4 +1,4 @@
-Línea Braille brailletouch, 40 generación Guía de Usuario
+Línea Braille brailletouch, 40 Guía de Usuario
 brailletouch.
 
 PUBLICADO POR
